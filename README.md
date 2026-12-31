@@ -2,7 +2,7 @@
 
 **Linear-Time Action-Conditioned Embodied World Model as Robot Simulator**
 
-[Project page](https://linearewm.github.io/LinearEWM/) · [Paper](https://arxiv.org/abs/2612.10559) · [Video demonstrations](https://linearewm.github.io/LinearEWM/#rollouts) · [Policy results](https://linearewm.github.io/LinearEWM/#results)
+[Project page](https://linearewm.github.io/LinearEWM/)
 
 Hongyu Yan, Jiahang Cao, Bin Li, Hang Lai, Hangjun Ye, Tao Kong, Xinghang Li, and Yadong Mu
 
