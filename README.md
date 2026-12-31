@@ -17,7 +17,7 @@ The [project page](https://linearewm.github.io/LinearEWM/) shows rollouts on Rob
 
 ## Release status
 
-This release includes the project overview and video demonstrations. Training code, inference code, and model weights remain private.
+Coming Soon
 
 ## Citation
 
